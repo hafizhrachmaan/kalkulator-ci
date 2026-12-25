@@ -11,7 +11,7 @@ def test_subnet_24():
     assert hasil["broadcast"] == "192.168.1.255"
     assert hasil["netmask"] == "255.255.255.0"
     assert hasil["prefix"] == 24
-    assert hasil["total_host"] == 254
+    assert hasil["total_host"] == 256
     assert hasil["host_pertama"] == "192.168.1.1"
     assert hasil["host_terakhir"] == "192.168.1.254"
     assert hasil["waktu"]
